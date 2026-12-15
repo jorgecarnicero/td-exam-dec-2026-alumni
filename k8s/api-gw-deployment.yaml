@@ -17,7 +17,7 @@ spec:
       containers:
         - name: api-gw
           image: gcr.io/imat-td-2026-202311417/jorge-td2026
-          imagePullPolicy: IfNotPresent
+          imagePullPolicy: IfNotPresent 
           ports:
             - name: http
               containerPort: 8080
