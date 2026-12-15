@@ -16,7 +16,7 @@ spec:
     spec:
       containers:
         - name: api-gw
-          image: [placeholder]
+          image: gcr.io/${{vars.GCP_PROJECT_ID}}/${{vars.GKE_CLUSTER}}
           imagePullPolicy: IfNotPresent
           ports:
             - name: http
