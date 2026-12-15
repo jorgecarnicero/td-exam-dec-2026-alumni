@@ -16,7 +16,7 @@ spec:
     spec:
       containers:
         - name: api-gw
-          image: gcr.io/${{vars.GCP_PROJECT_ID}}/${{vars.GKE_CLUSTER}}
+          image: gcr.io/imat-td-2026-202311417/jorge-td2026
           imagePullPolicy: IfNotPresent
           ports:
             - name: http
