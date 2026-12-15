@@ -9,7 +9,7 @@ env:
   PROJECT_ID: ${{vars.GCP_PROJECT_ID}}
   GKE_CLUSTER: ${{vars.GKE_CLUSTER}}
   GKE_ZONE: ${{vars.GKE_ZONE}}
-  IMAGE_NAME_API: gcr.io/$PROJECT_ID/$GKE_CLUSTER
+  IMAGE_NAME_API: gcr.io/${{vars.GCP_PROJECT_ID}}/${{vars.GKE_CLUSTER}}
 jobs:
   deploy:
     runs-on: ubuntu-latest
